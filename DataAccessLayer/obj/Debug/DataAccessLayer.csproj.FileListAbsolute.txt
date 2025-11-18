@@ -1,0 +1,6 @@
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\DataAccessLayer\bin\Debug\DataAccessLayer.dll
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\DataAccessLayer\bin\Debug\DataAccessLayer.pdb
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\DataAccessLayer\obj\Debug\DataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\DataAccessLayer\obj\Debug\DataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\DataAccessLayer\obj\Debug\DataAccessLayer.dll
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\DataAccessLayer\obj\Debug\DataAccessLayer.pdb

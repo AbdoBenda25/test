@@ -1,0 +1,12 @@
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\Delegate\bin\Debug\Delegate.exe.config
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\Delegate\bin\Debug\Delegate.exe
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\Delegate\bin\Debug\Delegate.pdb
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\Delegate\obj\Debug\Delegate.csproj.AssemblyReference.cache
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\Delegate\obj\Debug\Delegate.Form1.resources
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\Delegate\obj\Debug\Delegate.Form2.resources
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\Delegate\obj\Debug\Delegate.Properties.Resources.resources
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\Delegate\obj\Debug\Delegate.csproj.GenerateResource.cache
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\Delegate\obj\Debug\Delegate.csproj.CoreCompileInputs.cache
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\Delegate\obj\Debug\Delegate.exe
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\Delegate\obj\Debug\Delegate.pdb
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\Delegate\obj\Debug\Delegate.exe.config

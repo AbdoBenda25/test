@@ -1,0 +1,9 @@
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\BussinessLayer\bin\Debug\BussinessLayer.dll
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\BussinessLayer\bin\Debug\BussinessLayer.pdb
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\BussinessLayer\bin\Debug\DataAccessLayer.dll
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\BussinessLayer\bin\Debug\DataAccessLayer.pdb
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\BussinessLayer\obj\Debug\BussinessLayer.csproj.AssemblyReference.cache
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\BussinessLayer\obj\Debug\BussinessLayer.csproj.CoreCompileInputs.cache
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\BussinessLayer\obj\Debug\Bussines.E1038C4E.Up2Date
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\BussinessLayer\obj\Debug\BussinessLayer.dll
+C:\Users\abdob\OneDrive\Desktop\Hadhud\Course 19\BussinessLayer\obj\Debug\BussinessLayer.pdb

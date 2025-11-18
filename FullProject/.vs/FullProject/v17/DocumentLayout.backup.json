@@ -1,0 +1,159 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\abdob\\OneDrive\\Desktop\\Hadhud\\Course 19\\FullProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{30225539-FA3C-4922-A2C9-C9165941344E}|FullProject.csproj|c:\\users\\abdob\\onedrive\\desktop\\hadhud\\course 19\\fullproject\\licenseclasses\\managelicenseclasses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30225539-FA3C-4922-A2C9-C9165941344E}|FullProject.csproj|solutionrelative:licenseclasses\\managelicenseclasses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30225539-FA3C-4922-A2C9-C9165941344E}|FullProject.csproj|c:\\users\\abdob\\onedrive\\desktop\\hadhud\\course 19\\fullproject\\persons\\personinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30225539-FA3C-4922-A2C9-C9165941344E}|FullProject.csproj|solutionrelative:persons\\personinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30225539-FA3C-4922-A2C9-C9165941344E}|FullProject.csproj|c:\\users\\abdob\\onedrive\\desktop\\hadhud\\course 19\\fullproject\\persons\\managepeople.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30225539-FA3C-4922-A2C9-C9165941344E}|FullProject.csproj|solutionrelative:persons\\managepeople.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30225539-FA3C-4922-A2C9-C9165941344E}|FullProject.csproj|C:\\Users\\abdob\\OneDrive\\Desktop\\Hadhud\\Course 19\\FullProject\\persons\\managepeople.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{30225539-FA3C-4922-A2C9-C9165941344E}|FullProject.csproj|solutionrelative:persons\\managepeople.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30225539-FA3C-4922-A2C9-C9165941344E}|FullProject.csproj|c:\\users\\abdob\\onedrive\\desktop\\hadhud\\course 19\\fullproject\\persons\\personinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{30225539-FA3C-4922-A2C9-C9165941344E}|FullProject.csproj|solutionrelative:persons\\personinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30225539-FA3C-4922-A2C9-C9165941344E}|FullProject.csproj|C:\\Users\\abdob\\OneDrive\\Desktop\\Hadhud\\Course 19\\FullProject\\licenseclasses\\managelicenseclasses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{30225539-FA3C-4922-A2C9-C9165941344E}|FullProject.csproj|solutionrelative:licenseclasses\\managelicenseclasses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFCBDD9D-6F5E-4E29-A834-A63B8F016392}|..\\BussinessLayer\\BussinessLayer.csproj|c:\\users\\abdob\\onedrive\\desktop\\hadhud\\course 19\\bussinesslayer\\businesslayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{451AAFAE-E9F2-4418-B708-BA0E184EB120}|..\\DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\abdob\\onedrive\\desktop\\hadhud\\course 19\\dataaccesslayer\\dataaccesslayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ManagePeople.cs",
+              "DocumentMoniker": "C:\\Users\\abdob\\OneDrive\\Desktop\\Hadhud\\Course 19\\FullProject\\Persons\\ManagePeople.cs",
+              "RelativeDocumentMoniker": "Persons\\ManagePeople.cs",
+              "ToolTip": "C:\\Users\\abdob\\OneDrive\\Desktop\\Hadhud\\Course 19\\FullProject\\Persons\\ManagePeople.cs",
+              "RelativeToolTip": "Persons\\ManagePeople.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAASwEsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T14:04:10.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PersonInfo.cs",
+              "DocumentMoniker": "C:\\Users\\abdob\\OneDrive\\Desktop\\Hadhud\\Course 19\\FullProject\\Persons\\PersonInfo.cs",
+              "RelativeDocumentMoniker": "Persons\\PersonInfo.cs",
+              "ToolTip": "C:\\Users\\abdob\\OneDrive\\Desktop\\Hadhud\\Course 19\\FullProject\\Persons\\PersonInfo.cs*",
+              "RelativeToolTip": "Persons\\PersonInfo.cs*",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAvwBYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T14:00:07.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PersonInfo.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\abdob\\OneDrive\\Desktop\\Hadhud\\Course 19\\FullProject\\Persons\\PersonInfo.cs",
+              "RelativeDocumentMoniker": "Persons\\PersonInfo.cs",
+              "ToolTip": "C:\\Users\\abdob\\OneDrive\\Desktop\\Hadhud\\Course 19\\FullProject\\Persons\\PersonInfo.cs [Design]*",
+              "RelativeToolTip": "Persons\\PersonInfo.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T13:58:23.707Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ManagePeople.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\abdob\\OneDrive\\Desktop\\Hadhud\\Course 19\\FullProject\\Persons\\ManagePeople.cs",
+              "RelativeDocumentMoniker": "Persons\\ManagePeople.cs",
+              "ToolTip": "C:\\Users\\abdob\\OneDrive\\Desktop\\Hadhud\\Course 19\\FullProject\\Persons\\ManagePeople.cs [Design]",
+              "RelativeToolTip": "Persons\\ManagePeople.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T10:12:10.689Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ManageLicenseClasses.cs",
+              "DocumentMoniker": "C:\\Users\\abdob\\OneDrive\\Desktop\\Hadhud\\Course 19\\FullProject\\LicenseClasses\\ManageLicenseClasses.cs",
+              "RelativeDocumentMoniker": "LicenseClasses\\ManageLicenseClasses.cs",
+              "ToolTip": "C:\\Users\\abdob\\OneDrive\\Desktop\\Hadhud\\Course 19\\FullProject\\LicenseClasses\\ManageLicenseClasses.cs*",
+              "RelativeToolTip": "LicenseClasses\\ManageLicenseClasses.cs*",
+              "ViewState": "AgIAADIAAAAAAAAAAAAvwFYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T15:58:49.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ManageLicenseClasses.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\abdob\\OneDrive\\Desktop\\Hadhud\\Course 19\\FullProject\\LicenseClasses\\ManageLicenseClasses.cs",
+              "RelativeDocumentMoniker": "LicenseClasses\\ManageLicenseClasses.cs",
+              "ToolTip": "C:\\Users\\abdob\\OneDrive\\Desktop\\Hadhud\\Course 19\\FullProject\\LicenseClasses\\ManageLicenseClasses.cs [Design]*",
+              "RelativeToolTip": "LicenseClasses\\ManageLicenseClasses.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T15:58:47.076Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BusinessLayer.cs",
+              "DocumentMoniker": "C:\\Users\\abdob\\OneDrive\\Desktop\\Hadhud\\Course 19\\BussinessLayer\\BusinessLayer.cs",
+              "RelativeDocumentMoniker": "..\\BussinessLayer\\BusinessLayer.cs",
+              "ToolTip": "C:\\Users\\abdob\\OneDrive\\Desktop\\Hadhud\\Course 19\\BussinessLayer\\BusinessLayer.cs",
+              "RelativeToolTip": "..\\BussinessLayer\\BusinessLayer.cs",
+              "ViewState": "AgIAABwCAAAAAAAAAAA0wD8CAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T12:40:46.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DataAccessLayer.cs",
+              "DocumentMoniker": "C:\\Users\\abdob\\OneDrive\\Desktop\\Hadhud\\Course 19\\DataAccessLayer\\DataAccessLayer.cs",
+              "RelativeDocumentMoniker": "..\\DataAccessLayer\\DataAccessLayer.cs",
+              "ToolTip": "C:\\Users\\abdob\\OneDrive\\Desktop\\Hadhud\\Course 19\\DataAccessLayer\\DataAccessLayer.cs",
+              "RelativeToolTip": "..\\DataAccessLayer\\DataAccessLayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOIDAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T12:59:56.164Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
